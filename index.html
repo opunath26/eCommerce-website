@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eCommerce</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="mx-auto w-full max-w-[1200px]">
+
+    <!-- NavBar Section Start -->
+    <nav class="flex justify-between items-center bg-white px-6 py-4">
+
+        <!-- Logo -->
+        <div class="flex-shrink-0">
+            <img src="./images/logo.png" alt="Logo" class="h-10">
+        </div>
+
+        <!-- Menu for md and above -->
+        <div class="hidden md:flex">
+            <ul class="flex space-x-8 font-medium text-gray-700">
+                <li class="hover:text-blue-500 cursor-pointer">Home</li>
+                <li class="hover:text-blue-500 cursor-pointer">Shop</li>
+                <li class="hover:text-blue-500 cursor-pointer">About</li>
+                <li class="hover:text-blue-500 cursor-pointer">Contact</li>
+            </ul>
+        </div>
+
+        <!-- Icons -->
+        <div class="flex items-center space-x-4">
+            <img src="./images/man.png" alt="User" class="w-6 h-6 cursor-pointer">
+            <img src="./images/sharch.png" alt="Search" class="w-6 h-6 cursor-pointer">
+            <img src="./images/love.png" alt="Wishlist" class="w-6 h-6 cursor-pointer">
+            <img src="./images/shop.png" alt="Cart" class="w-6 h-6 cursor-pointer">
+        </div>
+    </nav>
+
+    <!-- Mobile  -->
+    <div class="md:hidden flex justify-center bg-gray-100 px-6 py-4">
+        <ul class="flex flex-col items-center space-y-4 font-medium text-gray-700">
+            <li class="hover:text-blue-500 cursor-pointer">Home</li>
+            <li class="hover:text-blue-500 cursor-pointer">Shop</li>
+            <li class="hover:text-blue-500 cursor-pointer">About</li>
+            <li class="hover:text-blue-500 cursor-pointer">Contact</li>
+        </ul>
+    </div>
+
+    <!-- Nav\bar section End -->
+
+    <!-- Banner Section Start -->
+     
+   <section class="relative mx-auto mt-10 px-4 w-full max-w-[1200px]">
+        <div class="relative rounded-lg overflow-hidden">
+            <!-- Background Image -->
+            <img 
+                src="./images/bgimg.png" 
+                alt="Banner Background" 
+                class="w-full h-auto min-h-[300px] md:min-h-[400px] lg:min-h-[500px] object-cover"
+            >
+
+            <!-- Content Box -->
+            <div class="top-1/2 right-4 md:right-8 lg:right-20 absolute bg-yellow-100 shadow-lg p-4 md:p-6 lg:p-8 rounded-lg max-w-xs sm:max-w-sm md:max-w-md -translate-y-1/2 transform">
+                <p class="text-gray-600 text-xs md:text-sm">New Arrival</p>
+                <h2 class="mt-2 mb-3 md:mb-4 font-bold text-yellow-800 text-lg sm:text-xl md:text-2xl lg:text-3xl">Discover Our New Collection</h2>
+                <p class="mb-4 md:mb-6 text-gray-700 text-sm md:text-base">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis.</p>
+                <button class="bg-yellow-800 hover:bg-yellow-700 px-4 md:px-6 py-2 md:py-2 rounded text-white text-sm md:text-base transition-colors duration-300">BUY NOW</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner Section End -->
+
+    <!-- 3 crd section start -->
+<section class="mx-auto mt-20 px-4 py-10 max-w-[1200px]">
+  <div class="mb-8 text-center">
+    <h2 class="font-bold text-2xl md:text-3xl">Browse The Range</h2>
+    <p class="mt-2 text-gray-500 text-sm md:text-base">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    </p>
+  </div>
+
+  <div class="gap-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3">
+    <!-- Dining -->
+    <div class="group rounded-lg overflow-hidden">
+      <img 
+        src="./images/Dining.png" 
+        alt="Dining" 
+        class="w-full h-64 sm:h-72 md:h-80 object-cover group-hover:scale-105 transition-transform duration-300"
+      >
+      <h3 class="mt-3 font-semibold text-base md:text-lg text-center">Dining</h3>
+    </div>
+
+    <!-- Living -->
+    <div class="group rounded-lg overflow-hidden">
+      <img 
+        src="./images/Living.png" 
+        alt="Living" 
+        class="w-full h-64 sm:h-72 md:h-80 object-cover group-hover:scale-105 transition-transform duration-300"
+      >
+      <h3 class="mt-3 font-semibold text-base md:text-lg text-center">Living</h3>
+    </div>
+
+    <!-- Bedroom -->
+    <div class="group rounded-lg overflow-hidden">
+      <img 
+        src="./images/Bedroom.png" 
+        alt="Bedroom" 
+        class="w-full h-64 sm:h-72 md:h-80 object-cover group-hover:scale-105 transition-transform duration-300"
+      >
+      <h3 class="mt-3 font-semibold text-base md:text-lg text-center">Bedroom</h3>
+    </div>
+  </div>
+</section>
+
+
+<!-- Main banner -->
+<div class="bg-orange-50 mt-20 min-h-screen hero">
+  <div class="lg:flex-row flex-col hero-content">
+    <img
+      src="./images/wroom.jpg"
+      class="shadow-2xl rounded-lg max-w-sm h-[500px]"
+    />
+    <img
+      src="./images/wroom3.jpg"
+      class="shadow-2xl rounded-lg max-w-sm h-[495px]"
+    />
+    <div>
+      <h1 class="font-bold text-5xl">50+ Beautiful rooms 
+inspiration</h1>
+      <p class="py-6">
+        Our designer already made a lot of beautiful prototipe of rooms that inspire you
+      </p>
+      <button class="bg-amber-800 hover:bg-amber-700 text-white btn">Explore More</button>
+    </div>
+  </div>
+</div>
+
+<!-- Footer section Start-->
+ <footer class="mt-20 px-4 py-8 border-t-2">
+        <div class="mx-auto max-w-6xl">
+            <!-- Top section with company info and navigation -->
+            <div class="gap-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 mb-8">
+                <!-- Company info -->
+                <div>
+                    <h2 class="mb-4 font-bold text-2xl">Funiro.</h2>
+                    <address class="text-gray-600 not-italic">
+                        400 University Drive Suite 200<br>
+                        Coral Gables,<br>
+                        FL 33134 USA
+                    </address>
+                </div>
+                
+                <!-- Links column -->
+                <div>
+                    <h3 class="mb-4 font-semibold">Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-600 hover:text-black">Home</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-black">Shop</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-black">About</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-black">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Help column -->
+                <div>
+                    <h3 class="mb-4 font-semibold">Help</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-600 hover:text-black">Payment Options</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-black">Returns</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-black">Privacy Policies</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="mb-4 font-semibold">Newsletter</h3>
+                    <form class="flex flex-col space-y-2">
+                        <input 
+                            type="email" 
+                            placeholder="Enter Your Email Address" 
+                            class="px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-1 focus:ring-black">
+                        <button 
+                            type="submit" 
+                            class="bg-black hover:bg-gray-800 px-4 py-2 rounded text-white transition-colors" >
+                            SUBSCRIBE
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Bottom section with copyright -->
+            <div class="pt-4 border-gray-300 border-t text-gray-600 text-center">
+                <p>2023 funiro. All rights reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Footer section End -->
+     
+
+
+
+
+</body>
+</html>
